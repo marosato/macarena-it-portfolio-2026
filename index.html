@@ -22,7 +22,7 @@
     color: transparent;
 
   }
-  .home h1 { --glass-base: #9b9da2; --glass-glint: #aaaeb3; }
+  .home h1 { --glass-base: #e9edf5; --glass-glint: #fff; }
   [data-theme=light] .home h1 { --glass-base: #101113; --glass-glint: #232427; }
 }
 @keyframes nameReflection {
@@ -30,7 +30,7 @@
   to { background-position-x: var(--shine-period); }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .home h1 { --shine-period: 4em; --moving-glint: #eff1f5; }
+  .home h1 { --shine-period: 4em; --moving-glint: #fff; }
   [data-theme=light] .home h1 { --moving-glint: #656972; }
   .glassName {
     background-image: linear-gradient(110deg, var(--glass-base) 29%, var(--moving-glint) 48%, var(--glass-base) 63%);
